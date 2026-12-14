@@ -1,5 +1,9 @@
 # SymbolTracker
 
+**⚠️ Archived Repository**
+
+This project is no longer actively maintained and has been archived. No further updates, bug fixes, or feature enhancements are planned. The repository is kept available for reference purposes only.
+
 ## Description
 
 This project is a Symfony application for managing company symbols and displaying their historical quotes.
